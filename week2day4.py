@@ -79,6 +79,26 @@ print("\n=== Remaining Missing Values ===")
 print(clean_df.isnull().sum())
 
 
+from pathlib import Path
+
+out_dir = Path("week-2/day-4")
+out_dir.mkdir(parents=True, exist_ok=True)
+
+# 1. Save cleaned dataset
+csv_path = out_dir / "cleaned_dataset.csv"
+clean_df.to_csv(csv_path, index=False)
+
+
+comparison = pd.DataFrame({
+    "column": df.columns,
+    "missing_before": [int(df[c].isnull().sum()) for c in df.columns],
+    "missing_after": [int(clean_df[c].isnull().sum()) for c in df.columns],
+    "unique_before": [int(df[c].nunique(dropna=True)) for c in df.columns],
+    "unique_after": [int(clean_df[c].nunique(dropna=True)) for c in df.columns],
+})
+
+
+
 
 """
 Data Quality Log
