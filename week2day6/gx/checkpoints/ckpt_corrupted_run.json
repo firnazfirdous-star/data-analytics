@@ -1,0 +1,12 @@
+{
+  "actions": [],
+  "id": "2c78197b-70d2-40f9-aada-a18a33928d4a",
+  "name": "ckpt_corrupted_run",
+  "result_format": "SUMMARY",
+  "validation_definitions": [
+    {
+      "id": "fa62323e-2969-474f-8ee1-baa3e6f8b13c",
+      "name": "val_corrupted_run"
+    }
+  ]
+}

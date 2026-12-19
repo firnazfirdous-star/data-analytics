@@ -1,0 +1,12 @@
+{
+  "actions": [],
+  "id": "a87501ab-e87f-4142-8343-dc9334e57147",
+  "name": "ckpt_clean_run",
+  "result_format": "SUMMARY",
+  "validation_definitions": [
+    {
+      "id": "34746e79-9740-458a-bf72-377add7d87bc",
+      "name": "val_clean_run"
+    }
+  ]
+}

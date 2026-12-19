@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "d78bdedf-ee68-4a15-9c58-7c8ee0655b5a",
+      "name": "week2_orders_asset"
+    },
+    "batch_definition": {
+      "id": "5e9ed6e7-7082-48ec-8124-4c430c46d88a",
+      "name": "whole_df"
+    },
+    "datasource": {
+      "id": "58a8ecc8-0c77-42d1-8a60-f6cb86ff4077",
+      "name": "csv_source"
+    }
+  },
+  "id": "fa62323e-2969-474f-8ee1-baa3e6f8b13c",
+  "name": "val_corrupted_run",
+  "suite": {
+    "id": "bce292f4-5631-410f-b7c5-8181d4cc6a22",
+    "name": "week2_day6_8_expectations"
+  }
+}

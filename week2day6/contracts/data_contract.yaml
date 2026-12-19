@@ -1,0 +1,50 @@
+dataset_name: week2_orders_dataset
+version: "1.0"
+producer: student_data_analyst
+consumer: bi_dashboard
+source_file: data/clean_dataset.csv
+refresh_sla: daily_08_00_ist
+
+schema:
+  - name: order_id
+    type: string
+    required: true
+    unique: true
+    pii: false
+  - name: timestamp
+    type: datetime
+    required: true
+    pii: false
+  - name: city
+    type: string
+    required: true
+    pii: quasi_identifier
+    handling: generalize_if_small_group
+  - name: payment_method
+    type: string
+    required: true
+    pii: false
+  - name: order_value
+    type: float
+    required: true
+    min: 0
+    pii: false
+  - name: items_count
+    type: integer
+    required: true
+    min: 1
+    pii: false
+  - name: sensor_temp_c
+    type: float
+    required: true
+    pii: false
+  - name: order_value_capped
+    type: float
+    required: true
+    min: 0
+    pii: false
+
+quality_gate:
+  engine: great_expectations
+  suite: week2_day6_8_expectations
+  block_dashboard_on_fail: true

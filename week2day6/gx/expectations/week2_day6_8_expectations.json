@@ -1,0 +1,94 @@
+{
+  "expectations": [
+    {
+      "id": "5107eeb7-0f7d-4cbf-8e0c-9e64b0f94df3",
+      "kwargs": {
+        "min_value": 1
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_table_row_count_to_be_between"
+    },
+    {
+      "id": "522d36d4-ccf7-4331-8a94-fcbee2a2ae75",
+      "kwargs": {
+        "column_set": [
+          "order_id",
+          "timestamp",
+          "city",
+          "payment_method",
+          "order_value",
+          "items_count",
+          "sensor_temp_c",
+          "order_value_capped"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_table_columns_to_match_set"
+    },
+    {
+      "id": "4704ec39-2214-47ed-9b8a-2bc89458fc5a",
+      "kwargs": {
+        "column": "order_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "35b3188b-ef22-4f84-bf11-e5ea3b7c79a2",
+      "kwargs": {
+        "column": "order_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "7ac01dd0-21d2-4040-a33d-410ea294413a",
+      "kwargs": {
+        "column": "order_value",
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "69295cfa-ae16-4189-9bc4-7c83f9e878d3",
+      "kwargs": {
+        "column": "items_count",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "ceae1b95-02fa-44d6-a52d-bb4870ebb3b2",
+      "kwargs": {
+        "column": "payment_method"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "b1eece3c-8677-4ba3-87df-fd9885ec8731",
+      "kwargs": {
+        "column": "order_value_capped",
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    }
+  ],
+  "id": "bce292f4-5631-410f-b7c5-8181d4cc6a22",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "week2_day6_8_expectations",
+  "notes": null
+}
